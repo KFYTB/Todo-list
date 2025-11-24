@@ -1,0 +1,121 @@
+.box{
+    width: 600px;
+    height: auto;
+    margin: auto;
+    margin-top: 60px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    background: linear-gradient(70deg, red, #ff0095, #4900ff, #00ffe7);
+    border-radius: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+#Mybody{
+    background:linear-gradient(45deg, #1000f5, #00f2ff,#1000f5, #00ff9d);
+    height: 100vh;
+    margin: 0;
+    font-style:unset;
+}
+
+.list{
+   text-align: left;
+   border-radius: 20px;
+   
+}
+#input-list{
+    width: 300px;
+    height: 30px;
+    font-size: 20px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.list li{
+    margin: 10px 0;
+    font-size: 20px;
+    padding: 5px;
+    border: 2px solid black;
+    list-style: none;
+    width: 500px;
+    height: 20px;
+    position: relative;
+    display: block;
+    flex-direction: row;
+    overflow: hidden;
+    border-radius: 10px;
+    
+    
+}
+#list-item  #complete{
+    position: absolute;
+    left: 450px;
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lawngreen;
+    border-radius: 5px;
+    
+}
+#list-item  #delete{
+    position: absolute;
+    left: 480px;
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(247, 47, 47);
+    border-radius: 5px;
+
+}
+#list-style{
+    background:linear-gradient(90deg, #15ff00, #00ff37, #33ff00af, #48ff00);
+    color: black;
+    text-shadow: white 1px 1px 2px;
+    font-family:monospace;
+}
+
+#AddButton{
+    width: 70px;
+    height: 31px;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: #00ff94;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.background{
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    z-index: 1;
+    gap: 50px;
+    position: fixed;
+    overflow: calc();
+    animation: move 60s linear infinite;
+}
+
+.background div{ 
+    width: 100px;
+    height: 700px;
+    rotate: -45deg;
+    box-shadow:0 0 10px rgb(255, 255, 255);
+    background:linear-gradient(45deg, #1000f5, #00f2ff,#1000f5, #00ff9d);
+    margin-top: -90px;
+    position:sticky
+}
+@keyframes move{
+    0% { transform: translateX(0); }
+    50% { transform: translateX(-20%);
+     }
+    100% { transform: translateX(0); }
+}
+
